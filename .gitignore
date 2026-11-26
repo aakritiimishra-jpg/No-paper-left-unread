@@ -1,0 +1,67 @@
+# Environment and Secrets
+.env
+*.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# Pytest / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE & OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Outputs (temporary runs)
+outputs/temp_*
+
+# IndicSentM specific rules
+IndicSentM/checkpoints/*.pt
+IndicSentM/checkpoints/*.pth
+IndicSentM/checkpoints/*.bin
+IndicSentM/checkpoints/*.ckpt
+IndicSentM/dataset/raw/*
+IndicSentM/dataset/processed/*
+!IndicSentM/dataset/raw/.gitkeep
+!IndicSentM/dataset/processed/.gitkeep
+IndicSentM/outputs/predictions/*.csv
+IndicSentM/outputs/predictions/*.json
+IndicSentM/outputs/plots/*.png
+IndicSentM/outputs/plots/*.pdf
+IndicSentM/.EasyOCR/
+

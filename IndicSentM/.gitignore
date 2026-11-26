@@ -1,0 +1,68 @@
+# ============================================================
+# IndicSentM — .gitignore
+# Files listed here will NOT be tracked by Git.
+# ============================================================
+
+# ── Python cache files ─────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environments ───────────────────────────────────
+venv/
+env/
+.venv/
+ENV/
+
+# ── Jupyter Notebooks (temporary checkpoints) ─────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── PyTorch model weights (large files — don't push to GitHub) ──
+checkpoints/*.pt
+checkpoints/*.pth
+checkpoints/*.bin
+checkpoints/*.ckpt
+
+# ── Dataset files (too large for GitHub) ──────────────────
+dataset/raw/*
+dataset/processed/*
+# EXCEPTION: keep the placeholder files so the folders exist
+!dataset/raw/.gitkeep
+!dataset/processed/.gitkeep
+
+# ── Output files ───────────────────────────────────────────
+outputs/predictions/*.csv
+outputs/predictions/*.json
+outputs/plots/*.png
+outputs/plots/*.pdf
+
+# ── EasyOCR model cache (downloaded automatically) ────────
+.EasyOCR/
+
+# ── macOS system files ─────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── IDE/editor settings ────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Environment variables (NEVER commit secrets!) ──────────
+.env
+.env.local
+.env.*.local
+
+# ── Logs ───────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Temporary files ────────────────────────────────────────
+*.tmp
+*.temp
+tmp/
